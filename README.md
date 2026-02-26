@@ -70,3 +70,7 @@ The `fc:frame` meta tag in `index.html` makes your app URL shareable in feeds wi
 ## 📝 License
 
 MIT
+
+## Contributing
+
+Contributions welcome!
